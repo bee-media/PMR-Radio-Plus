@@ -20,6 +20,7 @@ Android 8.0 или новее, интернет и учётная запись �
 
 ## Ссылки
 
+- [История версий (что нового)](CHANGELOG.md)
 - [Политика конфиденциальности](https://radio.bee-network.ru/privacy)
 - [Правила сети](https://radio.bee-network.ru/rules)
 - [Мосты и радиолинки сети](https://radio.bee-network.ru)
